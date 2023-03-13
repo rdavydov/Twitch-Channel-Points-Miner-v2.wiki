@@ -4,6 +4,7 @@
 4. log into Portainer
 5. click Containers on the left menu
 <img width="263" alt="container" src="https://user-images.githubusercontent.com/61943052/224624574-45f650d6-547d-4f67-a1cb-371e8215fc68.png">
+
 6.click add container
 <img width="402" alt="add container" src="https://user-images.githubusercontent.com/61943052/224624802-b7a6233b-1eb0-4311-8618-039b94d8cbcf.png">
 7. Choose a name (e.g. twitch) and copy "rdavidoff/twitch-channel-points-miner-v2" into image
