@@ -29,3 +29,9 @@
 
 <img width="318" alt="deploy" src="https://user-images.githubusercontent.com/61943052/224626582-085cebd9-2caa-471a-81b9-542c23423b3f.png">
 
+# Accessing Analytics
+it might be worth trying to set the analytics to run on 0.0.0.0 port 5000 that what i have mine set to after seeing other people having issues with using 127.0.0.1
+
+also make sure that when you are connecting to the UI you are connecting with the containers IP since i assume it isn't considered local to the machine
+
+_Originally posted by @ikeman2003 in https://github.com/rdavydov/Twitch-Channel-Points-Miner-v2/issues/221#issuecomment-1483965484_
